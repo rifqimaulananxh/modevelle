@@ -1,0 +1,19 @@
+{
+  "name": "modevelle-video-production",
+  "private": true,
+  "version": "1.0.0",
+  "packageManager": "pnpm@11.15.1",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.jsx",
+    "render": "remotion render src/index.jsx ModevelleAd out/modevelle-ad.mp4 --codec=h264 --crf=18",
+    "render:story": "remotion render src/index.jsx ModevelleStoryAd out/modevelle-story-ad.mp4 --codec=h264 --crf=18",
+    "render:all": "pnpm run render && pnpm run render:story"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.507",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.507"
+  }
+}
